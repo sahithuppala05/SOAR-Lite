@@ -1,0 +1,4 @@
+# Known-safe public IPs to exclude from enrichment (one IP per line)
+# Example: Public DNS resolvers, trusted corporate egress IPs
+8.8.8.8
+1.1.1.1

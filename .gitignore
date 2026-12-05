@@ -1,0 +1,32 @@
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Runtime & generated artifacts
+cache/*.json
+reports/*.json
+reports/*.md
+reports/*.pdf
+samples/filtered_*.csv
+samples/win_*.csv
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

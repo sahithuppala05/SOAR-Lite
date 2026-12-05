@@ -1,0 +1,28 @@
+Dec 05 09:58:01 web01 systemd[1]: Started Daily apt download activities.
+Dec 05 09:59:10 web01 sshd[1012]: Accepted publickey for ubuntu from 192.168.1.50 port 51234 ssh2
+Dec 05 09:59:44 web01 sshd[1015]: Accepted password for deploy from 10.0.2.15 port 49811 ssh2
+Dec 05 10:00:02 web01 CRON[1019]: (root) CMD (/usr/local/bin/healthcheck.sh)
+Dec 05 10:00:18 web01 sshd[1024]: Failed password for invalid user admin from 10.0.0.15 port 44312 ssh2
+Dec 05 10:00:25 web01 sshd[1027]: Failed password for root from 192.168.1.105 port 55210 ssh2
+Dec 05 10:00:39 web01 sshd[1031]: Failed password for invalid user test from 172.16.5.22 port 40120 ssh2
+Dec 05 10:00:45 web01 sshd[1034]: Failed password for root from 127.0.0.1 port 38810 ssh2
+Dec 05 10:01:02 web01 sshd[1040]: Failed password for root from 8.8.8.8 port 48102 ssh2
+Dec 05 10:01:15 fw01 kernel: [UFW BLOCK] IN=eth0 SRC=1.1.1.1 DST=192.168.1.10 PROTO=UDP DPT=53
+Dec 05 10:01:30 nginx[881]: 203.0.113.45 - - "GET /index.html HTTP/1.1" 200 1024 "-" "Mozilla/5.0"
+Dec 05 10:01:35 nginx[881]: 198.51.100.14 - - "GET /assets/logo.png HTTP/1.1" 200 4096 "-" "Mozilla/5.0"
+Dec 05 10:02:01 web01 sshd[1055]: Failed password for invalid user root from 185.220.101.1 port 53211 ssh2
+Dec 05 10:02:03 web01 sshd[1056]: Failed password for invalid user root from 185.220.101.1 port 53214 ssh2
+Dec 05 10:02:05 web01 sshd[1057]: Failed password for invalid user admin from 185.220.101.1 port 53219 ssh2
+Dec 05 10:02:07 web01 sshd[1058]: Failed password for invalid user oracle from 185.220.101.1 port 53222 ssh2
+Dec 05 10:02:09 web01 sshd[1059]: Failed password for invalid user postgres from 185.220.101.1 port 53225 ssh2
+Dec 05 10:02:12 fw01 kernel: [UFW BLOCK] IN=eth0 SRC=185.220.101.1 DST=192.168.1.10 PROTO=TCP DPT=22
+Dec 05 10:03:11 fw01 kernel: [UFW BLOCK] IN=eth0 SRC=45.155.205.233 DST=192.168.1.10 PROTO=TCP DPT=3389
+Dec 05 10:03:14 fw01 kernel: [UFW BLOCK] IN=eth0 SRC=45.155.205.233 DST=192.168.1.10 PROTO=TCP DPT=445
+Dec 05 10:03:18 win-dc01 Security[4625]: EventID=4625 An account failed to log on. Account=Administrator SourceIP=45.155.205.233
+Dec 05 10:04:02 nginx[881]: 118.25.6.39 - - "GET /wp-login.php HTTP/1.1" 403 162 "-" "python-requests/2.31"
+Dec 05 10:04:05 nginx[881]: 118.25.6.39 - - "POST /xmlrpc.php HTTP/1.1" 403 162 "-" "python-requests/2.31"
+Dec 05 10:04:08 nginx[881]: 118.25.6.39 - - "GET /.env HTTP/1.1" 401 180 "-" "curl/8.4.0"
+Dec 05 10:04:12 fw01 kernel: [UFW DENY] IN=eth0 SRC=118.25.6.39 DST=192.168.1.10 PROTO=TCP DPT=8080
+Dec 05 10:05:19 nginx[881]: 9.9.9.9 - - "GET /admin HTTP/1.1" 403 162 "-" "Mozilla/5.0"
+Dec 05 10:06:00 web01 sshd[1088]: Disconnected from user ubuntu 192.168.1.50 port 51234
+Dec 05 10:06:15 nginx[881]: 10.0.0.42 - - "GET /health HTTP/1.1" 200 15 "-" "kube-probe/1.29"
