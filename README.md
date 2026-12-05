@@ -97,6 +97,18 @@ python src/soar_lite.py --input samples/auth_sample.log --markdown
 [+] Executive PDF report saved to: reports\triage_report_20261205_114525.pdf
 ```
 
+### Sample Executive PDF Report & Findings
+View the generated 2-page sample report: **[docs/sample_triage_report.pdf](docs/sample_triage_report.pdf)**
+
+From `samples/auth_sample.log` (14 suspicious external log events across 4 unique public IPv4 indicators):
+
+| IP Address | Severity | Hits | VT Malicious | AbuseIPDB Score | ISP / AS Owner | Auto-Tags |
+| :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `185.220.101.1` | **CRITICAL** | 6 | 13 | 100% (494 reports) | Artikel10 e.V. (DE) | `tor-exit-node`, `high-frequency-burst`, `known-malicious` |
+| `45.155.205.233` | **CRITICAL** | 3 | 19 | 0% | Cloud Technologies LLC trading as Cloud.ru (RU) | `known-malicious` |
+| `118.25.6.39` | **CLEAN** | 4 | 0 | 0% (1 report) | Tencent Cloud Computing (Beijing) Co., Ltd (CN) | `no-threat-intel-hits` |
+| `9.9.9.9` | **CLEAN** | 1 | 0 | 0% (138 reports) | Quad9 (US) | `no-threat-intel-hits` |
+
 ## Severity Auto-Tagging Rubric
 
 | Severity | Criteria | Recommended SOC Action |
